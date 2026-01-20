@@ -2,6 +2,8 @@
 
 A frontend-only React application demonstrating an AI Agent that analyzes firewall change requests for security and operational risks.
 
+[**Live Demo**](https://witty-smoke-0169f721e.2.azurestaticapps.net)
+
 ## Features
 
 - **Dashboard**: Overview of risk distribution and recurring issues.
